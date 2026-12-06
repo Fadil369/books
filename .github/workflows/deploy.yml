@@ -1,7 +1,6 @@
 name: Deploy to GitHub Pages
 on:
-  push:
-    branches: [main]
+  # Pages is served from the gh-pages branch (see scripts/deploy.sh). Run this manually only if you switch the Pages source to GitHub Actions.
   workflow_dispatch:
 permissions:
   contents: read

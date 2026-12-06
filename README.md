@@ -14,5 +14,5 @@ npm run build    # outputs dist/
 - `src/config.ts`: WhatsApp number (`9665XXXXXXXX`) and email for the order button.
 
 ## Deploy
-Push to `main`. The workflow in `.github/workflows/deploy.yml` builds and publishes to GitHub Pages.
-In the repository: Settings > Pages > Source: **GitHub Actions**.
+The site is served from the `gh-pages` branch (Settings > Pages > Deploy from a branch > `gh-pages` / root).
+After editing content, run `bash scripts/deploy.sh` to rebuild and republish.
