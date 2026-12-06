@@ -77,9 +77,14 @@ export function BookDialog({ book, category, onClose }: { book: Book; category?:
               </ul>
             )}
             <div className="mt-7 flex flex-wrap items-center gap-3">
+              {book.payment_url && (
+                <a href={book.payment_url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 cursor-pointer items-center justify-center rounded-full bg-midnight px-6 font-semibold text-white transition-colors hover:bg-medical">
+                  {t('buyNow')}
+                </a>
+              )}
               <button
                 onClick={() => { if (inCart) { onClose(); cart.setOpen(true) } else { cart.add(book) } }}
-                className="inline-flex min-h-12 cursor-pointer items-center justify-center rounded-full bg-ember px-6 font-semibold text-white transition-colors hover:bg-orange-700"
+                className={`inline-flex min-h-12 cursor-pointer items-center justify-center rounded-full px-6 font-semibold transition-colors ${book.payment_url ? 'border border-midnight/20 text-midnight hover:bg-paper' : 'bg-ember text-white hover:bg-orange-700'}`}
               >
                 {inCart ? t('inCart') : t('addToCart')}
               </button>

@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next'
 import { AnimatePresence } from 'motion/react'
 import catalog from './data/catalog.json'
 import categories from './data/categories.json'
+import paymentLinks from './data/payment-links.json'
 import type { Book, Category, CategoryId } from './types'
 import { applyDir } from './i18n'
 import { config } from './config'
@@ -13,7 +14,10 @@ import { BookDialog } from './components/BookDialog'
 import { CartDrawer } from './components/CartDrawer'
 import { CartProvider, useCart } from './cart'
 
-const books = catalog as Book[]
+// Only Stripe-hosted checkout URLs are accepted, so a bad entry can never send buyers elsewhere.
+const safe = (u?: string) => (u && /^https:\/\/(buy|checkout)\.stripe\.com\//.test(u) ? u : undefined)
+const links = paymentLinks as Record<string, string>
+const books: Book[] = (catalog as Book[]).map((b) => ({ ...b, payment_url: safe(links[b.slug]) }))
 const cats = (categories as Category[]).filter((c) => books.some((b) => b.category === c.id))
 
 function Store() {

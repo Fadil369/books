@@ -97,6 +97,7 @@ export function CartDrawer() {
                       <p className="line-clamp-2 text-[15px] font-semibold leading-snug">{ar ? b.title_ar : b.title_en}</p>
                       <p className="mt-1 text-sm text-slate-brand">{b.price_sar} {t('sar')}</p>
                     </div>
+                    {b.payment_url && <a href={b.payment_url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-10 items-center rounded-full bg-midnight px-4 text-sm font-semibold text-white hover:bg-medical">{t('payItem')}</a>}
                     <button onClick={() => remove(b.slug)} className="min-h-10 cursor-pointer rounded-full px-3 text-sm font-medium text-ember hover:bg-orange-50">{t('remove')}</button>
                   </li>
                 ))}

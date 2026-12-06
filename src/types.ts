@@ -18,6 +18,8 @@ export interface Book {
   created: string
   /** Optional price in SAR. Leave out to show "ask for price". */
   price_sar?: number
+  /** Stripe Payment Link for this book (from src/data/payment-links.json). */
+  payment_url?: string
 }
 
 export interface Category {
