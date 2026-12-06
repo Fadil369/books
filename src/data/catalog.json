@@ -19,7 +19,8 @@
     "format": "pdf",
     "size_mb": 7.34,
     "created": "2026-12-05T07:25:28.069Z",
-    "price_sar": 299
+    "price_sar": 299,
+    "preview_url": "./samples/the-republic-of-cells-complete-edition-english.pdf"
   },
   {
     "id": "the-republic-of-cells-complete-edition-arabic",
@@ -107,7 +108,8 @@
     "format": "pdf",
     "size_mb": 1.6,
     "created": "2026-08-09T07:47:45.422Z",
-    "price_sar": 250
+    "price_sar": 250,
+    "preview_url": "./samples/between-one-beat-and-another-arabic.pdf"
   },
   {
     "id": "between-one-beat-and-another-english",
@@ -129,7 +131,8 @@
     "format": "pdf",
     "size_mb": 1.51,
     "created": "2026-08-09T07:47:03.796Z",
-    "price_sar": 250
+    "price_sar": 250,
+    "preview_url": "./samples/between-one-beat-and-another-english.pdf"
   },
   {
     "id": "all-men-passed-through-here",
@@ -151,7 +154,8 @@
     "format": "pdf",
     "size_mb": 3.9,
     "created": "2026-08-05T22:17:51.815Z",
-    "price_sar": 250
+    "price_sar": 250,
+    "preview_url": "./samples/all-men-passed-through-here.pdf"
   },
   {
     "id": "all-men-passed-through-here-cover",
@@ -326,7 +330,8 @@
     "format": "pdf",
     "size_mb": 9.49,
     "created": "2026-07-19T21:56:16.371Z",
-    "price_sar": 149
+    "price_sar": 149,
+    "preview_url": "./samples/apple-ai-anatomy.pdf"
   },
   {
     "id": "digital-autonomy-blueprint",
@@ -348,7 +353,8 @@
     "format": "pdf",
     "size_mb": 7.35,
     "created": "2026-07-19T21:56:02.883Z",
-    "price_sar": 149
+    "price_sar": 149,
+    "preview_url": "./samples/digital-autonomy-blueprint.pdf"
   },
   {
     "id": "api-revision-notebook",
@@ -370,7 +376,8 @@
     "format": "pdf",
     "size_mb": 4.83,
     "created": "2026-07-19T21:55:47.566Z",
-    "price_sar": 149
+    "price_sar": 149,
+    "preview_url": "./samples/api-revision-notebook.pdf"
   },
   {
     "id": "solo-ai-business-blueprint",
@@ -634,7 +641,8 @@
     "format": "pdf",
     "size_mb": 9,
     "created": "2026-07-19T21:56:06.586Z",
-    "price_sar": 199
+    "price_sar": 199,
+    "preview_url": "./samples/the-ai-skill-economy.pdf"
   },
   {
     "id": "digital-organization-handbook",
@@ -656,7 +664,8 @@
     "format": "pdf",
     "size_mb": 6.13,
     "created": "2026-07-19T21:55:51.270Z",
-    "price_sar": 199
+    "price_sar": 199,
+    "preview_url": "./samples/digital-organization-handbook.pdf"
   },
   {
     "id": "saudi-health-innovation-guide",
@@ -898,7 +907,8 @@
     "format": "pdf",
     "size_mb": 9.92,
     "created": "2026-07-19T21:56:20.182Z",
-    "price_sar": 99
+    "price_sar": 99,
+    "preview_url": "./samples/brainsait-ai-masterclass.pdf"
   },
   {
     "id": "sbs-nphies-integration-blueprint",
@@ -920,7 +930,8 @@
     "format": "pdf",
     "size_mb": 6.32,
     "created": "2026-07-19T21:55:59.083Z",
-    "price_sar": 99
+    "price_sar": 99,
+    "preview_url": "./samples/sbs-nphies-integration-blueprint.pdf"
   },
   {
     "id": "sdc-fhir-stu-4-notes",
