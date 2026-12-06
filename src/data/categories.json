@@ -1,0 +1,37 @@
+[
+  {
+    "id": "business",
+    "name_ar": "أعمال",
+    "name_en": "Business",
+    "description_ar": "كتب ومذكرات عن ريادة الأعمال والذكاء الاصطناعي والإنتاجية والنجاح.",
+    "count": 13
+  },
+  {
+    "id": "develop",
+    "name_ar": "تطوير",
+    "name_en": "Development",
+    "description_ar": "كتب ومذكرات تقنية في البرمجة والواجهات البرمجية وبنية الأنظمة.",
+    "count": 8
+  },
+  {
+    "id": "gov",
+    "name_ar": "حكومي",
+    "name_en": "Government",
+    "description_ar": "أدلة التقنية الحكومية والامتثال الرقمي في المملكة العربية السعودية.",
+    "count": 1
+  },
+  {
+    "id": "healthcare",
+    "name_ar": "صحة",
+    "name_en": "Healthcare",
+    "description_ar": "كتب عن الرعاية الصحية الرقمية والذكاء الاصطناعي الطبي ومعايير التكامل الصحي.",
+    "count": 13
+  },
+  {
+    "id": "novel",
+    "name_ar": "روايات",
+    "name_en": "Novels",
+    "description_ar": "روايات وأعمال أدبية للدكتور محمد الفاضل.",
+    "count": 8
+  }
+]

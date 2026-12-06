@@ -1,0 +1,29 @@
+export type CategoryId = 'business' | 'develop' | 'gov' | 'healthcare' | 'novel'
+
+export interface Book {
+  id: string
+  slug: string
+  title_ar: string
+  title_en: string
+  author: string
+  category: CategoryId
+  series: string | null
+  language: 'ar' | 'en' | 'ar-en'
+  summary_ar: string
+  summary_en: string
+  tags: string[]
+  format: 'pdf' | 'doc'
+  size_mb: number | null
+  drive_url: string
+  created: string
+  /** Optional price in SAR. Leave out to show "ask for price". */
+  price_sar?: number
+}
+
+export interface Category {
+  id: CategoryId
+  name_ar: string
+  name_en: string
+  description_ar: string
+  count: number
+}
