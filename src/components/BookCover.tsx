@@ -15,7 +15,7 @@ function hash(s: string) {
   return Math.abs(h)
 }
 
-export function BookCover({ title, category, seed, size = 'md' }: { title: string; category: CategoryId; seed: string; size?: 'md' | 'lg' }) {
+export function BookCover({ title, category, seed, size = 'md' }: { title: string; category: CategoryId; seed: string; size?: 'sm' | 'md' | 'lg' }) {
   const [a, b, c] = palette[category]
   const angle = 130 + (hash(seed) % 70)
   const dotX = 15 + (hash(seed + 'x') % 70)
@@ -35,8 +35,10 @@ export function BookCover({ title, category, seed, size = 'md' }: { title: strin
       <div className="absolute size-[45%] rounded-full border border-white/15" style={{ bottom: '-12%', insetInlineStart: '20%' }} />
       <div className={`absolute inset-0 flex flex-col justify-end ps-[16%] pe-[9%] ${lg ? 'pb-8' : 'pb-5'}`}>
         <div className="mb-3 h-[3px] w-8 bg-white/70" />
+        {size !== 'sm' && <>
         <p className={`font-bold leading-snug text-white [text-wrap:balance] ${lg ? 'text-2xl' : 'text-[15px]'} line-clamp-4`}>{title}</p>
         <p className={`mt-2 font-medium text-white/70 ${lg ? 'text-sm' : 'text-[11px]'}`}>BrainSAIT</p>
+        </>}
       </div>
     </div>
   )

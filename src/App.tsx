@@ -10,11 +10,14 @@ import { Header } from './components/Header'
 import { Hero } from './components/Hero'
 import { BookCard } from './components/BookCard'
 import { BookDialog } from './components/BookDialog'
+import { CartDrawer } from './components/CartDrawer'
+import { CartProvider, useCart } from './cart'
 
 const books = catalog as Book[]
 const cats = (categories as Category[]).filter((c) => books.some((b) => b.category === c.id))
 
-export default function App() {
+function Store() {
+  const { open: cartOpen } = useCart()
   const { t, i18n } = useTranslation()
   const ar = i18n.language === 'ar'
   const [query, setQuery] = useState('')
@@ -86,6 +89,15 @@ export default function App() {
       <AnimatePresence>
         {open && <BookDialog book={open} category={catOf(open.category)} onClose={() => setOpenSlug(null)} />}
       </AnimatePresence>
+      <AnimatePresence>{cartOpen && <CartDrawer />}</AnimatePresence>
     </>
+  )
+}
+
+export default function App() {
+  return (
+    <CartProvider books={books}>
+      <Store />
+    </CartProvider>
   )
 }

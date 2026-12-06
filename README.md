@@ -10,7 +10,7 @@ npm run build    # outputs dist/
 ```
 
 ## Edit content
-- `src/data/catalog.json`: the books (built from the Google Drive folder). Each book has a `price_sar` (SAR). Edit it per book.
+- `src/data/catalog.json`: the books (built from the Google Drive folder). Each book has a `price_sar` (SAR). Edit it per book. Checkout collects name and phone, then opens WhatsApp with the full order (no online payment).
 - `src/config.ts`: WhatsApp number (`9665XXXXXXXX`) and email for the order button.
 
 ## Deploy

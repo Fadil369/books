@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import { motion } from 'motion/react'
 import type { Book, Category } from '../types'
-import { config } from '../config'
+import { useCart } from '../cart'
 import { BookCover } from './BookCover'
 
 export function BookDialog({ book, category, onClose }: { book: Book; category?: Category; onClose: () => void }) {
@@ -25,8 +25,9 @@ export function BookDialog({ book, category, onClose }: { book: Book; category?:
     }
   }, [onClose])
 
-  const msg = encodeURIComponent(t('orderMsg', { title: book.title_ar }))
-  const wa = `https://wa.me/${config.whatsapp}?text=${msg}`
+  const cart = useCart()
+  const inCart = cart.has(book.slug)
+  const priced = typeof book.price_sar === 'number'
   const lang = book.language === 'ar' ? t('langAr') : book.language === 'en' ? t('langEn') : t('langBoth')
 
   return (
@@ -76,13 +77,16 @@ export function BookDialog({ book, category, onClose }: { book: Book; category?:
               </ul>
             )}
             <div className="mt-7 flex flex-wrap items-center gap-3">
-              <a href={wa} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 cursor-pointer items-center justify-center rounded-full bg-ember px-6 font-semibold text-white transition-colors hover:bg-orange-700">
-                {t('order')}
-              </a>
+              <button
+                onClick={() => { if (inCart) { onClose(); cart.setOpen(true) } else { cart.add(book) } }}
+                className="inline-flex min-h-12 cursor-pointer items-center justify-center rounded-full bg-ember px-6 font-semibold text-white transition-colors hover:bg-orange-700"
+              >
+                {inCart ? t('inCart') : t('addToCart')}
+              </button>
               <a href={book.drive_url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 cursor-pointer items-center justify-center rounded-full border border-midnight/20 px-6 font-semibold text-midnight transition-colors hover:bg-paper">
                 {t('preview')}
               </a>
-              <span className="text-sm text-slate-brand">{book.price_sar ? `${book.price_sar} ${t('sar')}` : t('askPrice')}</span>
+              <span className="text-lg font-bold text-ink">{priced ? `${book.price_sar} ${t('sar')}` : t('askPrice')}</span>
             </div>
           </div>
         </div>
