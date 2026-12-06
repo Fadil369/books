@@ -88,9 +88,11 @@ export function BookDialog({ book, category, onClose }: { book: Book; category?:
               >
                 {inCart ? t('inCart') : t('addToCart')}
               </button>
-              <a href={book.drive_url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 cursor-pointer items-center justify-center rounded-full border border-midnight/20 px-6 font-semibold text-midnight transition-colors hover:bg-paper">
-                {t('preview')}
-              </a>
+              {book.preview_url && (
+                <a href={book.preview_url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 cursor-pointer items-center justify-center rounded-full border border-midnight/20 px-6 font-semibold text-midnight transition-colors hover:bg-paper">
+                  {t('preview')}
+                </a>
+              )}
               <span className="text-lg font-bold text-ink">{priced ? `${book.price_sar} ${t('sar')}` : t('askPrice')}</span>
             </div>
           </div>

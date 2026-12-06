@@ -14,7 +14,8 @@ export interface Book {
   tags: string[]
   format: 'pdf' | 'doc'
   size_mb: number | null
-  drive_url: string
+  /** Optional public sample (a few pages). Never the full book. */
+  preview_url?: string
   created: string
   /** Optional price in SAR. Leave out to show "ask for price". */
   price_sar?: number

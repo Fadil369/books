@@ -1,6 +1,6 @@
 [
   {
-    "id": "1PUOez2zGPbQHIzVAUyhDyKX99X0aYdKn",
+    "id": "the-republic-of-cells-complete-edition-english",
     "slug": "the-republic-of-cells-complete-edition-english",
     "title_ar": "جمهورية الخلايا - الطبعة الكاملة (إنجليزي)",
     "title_en": "The Republic of Cells - Complete Edition (English)",
@@ -18,12 +18,11 @@
     ],
     "format": "pdf",
     "size_mb": 7.34,
-    "drive_url": "https://drive.google.com/file/d/1PUOez2zGPbQHIzVAUyhDyKX99X0aYdKn/view",
     "created": "2026-12-05T07:25:28.069Z",
     "price_sar": 299
   },
   {
-    "id": "1v8rD6ssomy_xnLg-eDaWd3oQFmRIrKE-",
+    "id": "the-republic-of-cells-complete-edition-arabic",
     "slug": "the-republic-of-cells-complete-edition-arabic",
     "title_ar": "جمهورية الخلايا - الطبعة الكاملة (الثلاثية)",
     "title_en": "The Republic of Cells - Complete Edition (Arabic)",
@@ -41,12 +40,11 @@
     ],
     "format": "pdf",
     "size_mb": 11.07,
-    "drive_url": "https://drive.google.com/file/d/1v8rD6ssomy_xnLg-eDaWd3oQFmRIrKE-/view",
     "created": "2026-12-05T07:25:11.186Z",
     "price_sar": 299
   },
   {
-    "id": "1WvUnOlvemJd7DgjCZA3d8khvtB-ReibC",
+    "id": "the-virtuous-state-nile-united-states-arabic",
     "slug": "the-virtuous-state-nile-united-states-arabic",
     "title_ar": "الدولة الفاضلة: جمهورية النيل المتحدة وهندسة الدولة الممكنة",
     "title_en": "The Virtuous State - Nile United States (Arabic)",
@@ -64,12 +62,11 @@
     ],
     "format": "pdf",
     "size_mb": 18.81,
-    "drive_url": "https://drive.google.com/file/d/1WvUnOlvemJd7DgjCZA3d8khvtB-ReibC/view",
     "created": "2026-12-05T08:31:20.864Z",
     "price_sar": 250
   },
   {
-    "id": "1csBqgYPYZIGYdyFMpe8QfK2-fEX_NZqw",
+    "id": "the-virtuous-state-nile-united-states-english",
     "slug": "the-virtuous-state-nile-united-states-english",
     "title_ar": "الدولة الفاضلة: الولايات النيلية المتحدة (إنجليزي)",
     "title_en": "The Virtuous State - Nile United States (English)",
@@ -87,12 +84,11 @@
     ],
     "format": "pdf",
     "size_mb": 18.5,
-    "drive_url": "https://drive.google.com/file/d/1csBqgYPYZIGYdyFMpe8QfK2-fEX_NZqw/view",
     "created": "2026-12-05T08:31:14.839Z",
     "price_sar": 250
   },
   {
-    "id": "1MtHCSNKy9etICq9uoba_L3WGPRNEIZtJ",
+    "id": "between-one-beat-and-another-arabic",
     "slug": "between-one-beat-and-another-arabic",
     "title_ar": "بين نبضة وأخرى",
     "title_en": "Between One Beat and Another (Arabic)",
@@ -110,12 +106,11 @@
     ],
     "format": "pdf",
     "size_mb": 1.6,
-    "drive_url": "https://drive.google.com/file/d/1MtHCSNKy9etICq9uoba_L3WGPRNEIZtJ/view",
     "created": "2026-08-09T07:47:45.422Z",
     "price_sar": 250
   },
   {
-    "id": "1N5mibVHCttznF9h8oz1zJfKCBK7ftaC_",
+    "id": "between-one-beat-and-another-english",
     "slug": "between-one-beat-and-another-english",
     "title_ar": "بين نبضة وأخرى (إنجليزي)",
     "title_en": "Between One Beat and Another (English)",
@@ -133,12 +128,11 @@
     ],
     "format": "pdf",
     "size_mb": 1.51,
-    "drive_url": "https://drive.google.com/file/d/1N5mibVHCttznF9h8oz1zJfKCBK7ftaC_/view",
     "created": "2026-08-09T07:47:03.796Z",
     "price_sar": 250
   },
   {
-    "id": "1OPkdWlTEMzR4Yo8OONOP4-6IFHFPKc_4",
+    "id": "all-men-passed-through-here",
     "slug": "all-men-passed-through-here",
     "title_ar": "كل الرجال مَرُّوا من هنا",
     "title_en": "All Men Passed Through Here",
@@ -156,12 +150,11 @@
     ],
     "format": "pdf",
     "size_mb": 3.9,
-    "drive_url": "https://drive.google.com/file/d/1OPkdWlTEMzR4Yo8OONOP4-6IFHFPKc_4/view",
     "created": "2026-08-05T22:17:51.815Z",
     "price_sar": 250
   },
   {
-    "id": "1f_6q-wUYo9ISi6RwUS-j7AaPJ1NQPvZ5",
+    "id": "all-men-passed-through-here-cover",
     "slug": "all-men-passed-through-here-cover",
     "title_ar": "كل الرجال مَرُّوا من هنا - الغلاف",
     "title_en": "All Men Passed Through Here - Cover",
@@ -178,12 +171,11 @@
     ],
     "format": "pdf",
     "size_mb": 2.4,
-    "drive_url": "https://drive.google.com/file/d/1f_6q-wUYo9ISi6RwUS-j7AaPJ1NQPvZ5/view",
     "created": "2026-08-09T07:36:31.495Z",
     "price_sar": 250
   },
   {
-    "id": "1uEeZXPLOHX22NvWdyYe8WJbKwPxMLNJIMvlwKzSPJLg",
+    "id": "saudi-sovereign-govtech-etimad-nphies-wathq-and-pdpl-guide",
     "slug": "saudi-sovereign-govtech-etimad-nphies-wathq-and-pdpl-guide",
     "title_ar": "دليل التقنية الحكومية السيادية والامتثال الرقمي في المملكة العربية السعودية",
     "title_en": "Saudi Sovereign GovTech: Etimad, NPHIES, Wathq and PDPL Guide",
@@ -201,12 +193,11 @@
     ],
     "format": "doc",
     "size_mb": null,
-    "drive_url": "https://docs.google.com/document/d/1uEeZXPLOHX22NvWdyYe8WJbKwPxMLNJIMvlwKzSPJLg/edit?usp=drivesdk&ouid=112937905261519275217",
     "created": "2026-10-14T20:29:27.073Z",
     "price_sar": 129
   },
   {
-    "id": "1u7pPCEpIxIU0WbueErkKYgheBBcU0WaMdX-xHk7brI8",
+    "id": "brainsait-level-4-software-factory-guided-lab",
     "slug": "brainsait-level-4-software-factory-guided-lab",
     "title_ar": "مصنع البرمجيات الذاتي (المستوى الرابع) وهندسة أحزمة الوكلاء",
     "title_en": "BrainSAIT Level-4 Software Factory Guided Lab",
@@ -224,12 +215,11 @@
     ],
     "format": "doc",
     "size_mb": null,
-    "drive_url": "https://docs.google.com/document/d/1u7pPCEpIxIU0WbueErkKYgheBBcU0WaMdX-xHk7brI8/edit?usp=drivesdk&ouid=112937905261519275217",
     "created": "2026-10-14T20:28:55.463Z",
     "price_sar": 149
   },
   {
-    "id": "1UzPVcIIm1Xpp6vtu9zFushyy7ap7LIJS",
+    "id": "one-million-rps-achieved",
     "slug": "one-million-rps-achieved",
     "title_ar": "مليون طلب في الثانية: هندسة الأنظمة على حافة الانهيار",
     "title_en": "One Million RPS Achieved",
@@ -247,12 +237,11 @@
     ],
     "format": "pdf",
     "size_mb": 18.34,
-    "drive_url": "https://drive.google.com/file/d/1UzPVcIIm1Xpp6vtu9zFushyy7ap7LIJS/view",
     "created": "2026-07-19T21:59:16.304Z",
     "price_sar": 149
   },
   {
-    "id": "1QYLqcQe2TChCz2jYxPae4NEAu4E0W1NV",
+    "id": "dom-study-notes",
     "slug": "dom-study-notes",
     "title_ar": "ملاحظات دراسية: نموذج كائن المستند (DOM)",
     "title_en": "DOM Study Notes",
@@ -270,12 +259,11 @@
     ],
     "format": "pdf",
     "size_mb": 17.28,
-    "drive_url": "https://drive.google.com/file/d/1QYLqcQe2TChCz2jYxPae4NEAu4E0W1NV/view",
     "created": "2026-07-19T21:58:12.732Z",
     "price_sar": 149
   },
   {
-    "id": "1gS05VUW4rEvLwjNeVIVoviIkIT0a96tt",
+    "id": "stealth-python-networking",
     "slug": "stealth-python-networking",
     "title_ar": "شبكات بايثون المخصصة للبيئات المقيدة",
     "title_en": "Stealth Python Networking",
@@ -293,12 +281,11 @@
     ],
     "format": "pdf",
     "size_mb": 16.26,
-    "drive_url": "https://drive.google.com/file/d/1gS05VUW4rEvLwjNeVIVoviIkIT0a96tt/view",
     "created": "2026-07-19T21:57:42.281Z",
     "price_sar": 149
   },
   {
-    "id": "1P3YvZ7ctGc2azh9rgxpej-WeqHn7TGCW",
+    "id": "the-api-blueprint",
     "slug": "the-api-blueprint",
     "title_ar": "المخطط التفصيلي لاقتصاد واجهات البرمجة (API)",
     "title_en": "The API Blueprint",
@@ -316,12 +303,11 @@
     ],
     "format": "pdf",
     "size_mb": 12.7,
-    "drive_url": "https://drive.google.com/file/d/1P3YvZ7ctGc2azh9rgxpej-WeqHn7TGCW/view",
     "created": "2026-07-19T21:56:43.965Z",
     "price_sar": 149
   },
   {
-    "id": "1JKLGj8aVlps5q5Q_g7Ukkn-vUofCTb6t",
+    "id": "apple-ai-anatomy",
     "slug": "apple-ai-anatomy",
     "title_ar": "العقل السليكوني: معمارية M5",
     "title_en": "Apple AI Anatomy",
@@ -339,12 +325,11 @@
     ],
     "format": "pdf",
     "size_mb": 9.49,
-    "drive_url": "https://drive.google.com/file/d/1JKLGj8aVlps5q5Q_g7Ukkn-vUofCTb6t/view",
     "created": "2026-07-19T21:56:16.371Z",
     "price_sar": 149
   },
   {
-    "id": "1YPBl3EBVhYZwhiZxoY0TCz7xZ--qUyjn",
+    "id": "digital-autonomy-blueprint",
     "slug": "digital-autonomy-blueprint",
     "title_ar": "مخطط الاستقلال الرقمي",
     "title_en": "Digital Autonomy Blueprint",
@@ -362,12 +347,11 @@
     ],
     "format": "pdf",
     "size_mb": 7.35,
-    "drive_url": "https://drive.google.com/file/d/1YPBl3EBVhYZwhiZxoY0TCz7xZ--qUyjn/view",
     "created": "2026-07-19T21:56:02.883Z",
     "price_sar": 149
   },
   {
-    "id": "1UPJ10rXtExWorp3X8SdjXvlpXQF1wc29",
+    "id": "api-revision-notebook",
     "slug": "api-revision-notebook",
     "title_ar": "دفتر مراجعة واجهات البرمجة (API)",
     "title_en": "API Revision Notebook",
@@ -385,12 +369,11 @@
     ],
     "format": "pdf",
     "size_mb": 4.83,
-    "drive_url": "https://drive.google.com/file/d/1UPJ10rXtExWorp3X8SdjXvlpXQF1wc29/view",
     "created": "2026-07-19T21:55:47.566Z",
     "price_sar": 149
   },
   {
-    "id": "11e3TsNeHttRDbHO-YZXR_owd2B3wuepD",
+    "id": "solo-ai-business-blueprint",
     "slug": "solo-ai-business-blueprint",
     "title_ar": "دليل المطور المستقل: أتمتة الأعمال بالذكاء الاصطناعي",
     "title_en": "Solo AI Business Blueprint",
@@ -408,12 +391,11 @@
     ],
     "format": "pdf",
     "size_mb": 19.99,
-    "drive_url": "https://drive.google.com/file/d/11e3TsNeHttRDbHO-YZXR_owd2B3wuepD/view",
     "created": "2026-07-19T21:59:56.940Z",
     "price_sar": 199
   },
   {
-    "id": "13jSbgpw5aOZ0P6WMRvTqP9cVF0TyetgB",
+    "id": "the-ultimate-persistent-ai-agent",
     "slug": "the-ultimate-persistent-ai-agent",
     "title_ar": "وكيل الذكاء الاصطناعي الأقوى",
     "title_en": "The Ultimate Persistent AI Agent",
@@ -431,12 +413,11 @@
     ],
     "format": "pdf",
     "size_mb": 18.4,
-    "drive_url": "https://drive.google.com/file/d/13jSbgpw5aOZ0P6WMRvTqP9cVF0TyetgB/view",
     "created": "2026-07-19T21:59:21.939Z",
     "price_sar": 199
   },
   {
-    "id": "1uaosafcZ0norBnSG_8WBS1iYUSjPfxy1",
+    "id": "the-outlier-equation",
     "slug": "the-outlier-equation",
     "title_ar": "معادلة الاستثنائيين",
     "title_en": "The Outlier Equation",
@@ -454,12 +435,11 @@
     ],
     "format": "pdf",
     "size_mb": 18.08,
-    "drive_url": "https://drive.google.com/file/d/1uaosafcZ0norBnSG_8WBS1iYUSjPfxy1/view",
     "created": "2026-07-19T21:59:00.540Z",
     "price_sar": 199
   },
   {
-    "id": "1yxOMFTCXx1kQTFO-NtXj3F3LsWPDZ23j",
+    "id": "from-mind-to-market",
     "slug": "from-mind-to-market",
     "title_ar": "من الذهن إلى السوق: الدليل الشامل",
     "title_en": "From Mind to Market",
@@ -477,12 +457,11 @@
     ],
     "format": "pdf",
     "size_mb": 17.04,
-    "drive_url": "https://drive.google.com/file/d/1yxOMFTCXx1kQTFO-NtXj3F3LsWPDZ23j/view",
     "created": "2026-07-19T21:58:02.216Z",
     "price_sar": 199
   },
   {
-    "id": "19us_97LB_rvCaAn5vAXBfTxras3nsdgw",
+    "id": "professional-writing-mastery",
     "slug": "professional-writing-mastery",
     "title_ar": "أسرار وحيل الكتّاب المحترفين",
     "title_en": "Professional Writing Mastery",
@@ -500,12 +479,11 @@
     ],
     "format": "pdf",
     "size_mb": 17.03,
-    "drive_url": "https://drive.google.com/file/d/19us_97LB_rvCaAn5vAXBfTxras3nsdgw/view",
     "created": "2026-07-19T21:57:57.068Z",
     "price_sar": 199
   },
   {
-    "id": "1olQuPLGEQhtAcfdyileGY4XWYdB0T8pK",
+    "id": "etimad-digital-governance-blueprint",
     "slug": "etimad-digital-governance-blueprint",
     "title_ar": "الدليل الشامل للمشتريات الرقمية والحوكمة المالية: منظومة اعتماد",
     "title_en": "Etimad Digital Governance Blueprint",
@@ -523,12 +501,11 @@
     ],
     "format": "pdf",
     "size_mb": 15.71,
-    "drive_url": "https://drive.google.com/file/d/1olQuPLGEQhtAcfdyileGY4XWYdB0T8pK/view",
     "created": "2026-07-19T21:57:37.778Z",
     "price_sar": 199
   },
   {
-    "id": "10-Hszwzli3T3zDqd1uM0CPiDyjhiVjvF",
+    "id": "the-on-premise-ai-blueprint",
     "slug": "the-on-premise-ai-blueprint",
     "title_ar": "مخطط الذكاء الاصطناعي المحلي الخاص",
     "title_en": "The On-Premise AI Blueprint",
@@ -546,12 +523,11 @@
     ],
     "format": "pdf",
     "size_mb": 13.75,
-    "drive_url": "https://drive.google.com/file/d/10-Hszwzli3T3zDqd1uM0CPiDyjhiVjvF/view",
     "created": "2026-07-19T21:57:22.467Z",
     "price_sar": 199
   },
   {
-    "id": "1AE4wNgRSLyrviwYY0KBTPWVL44KU7mxi",
+    "id": "one-ecosystem-limitless-intelligence",
     "slug": "one-ecosystem-limitless-intelligence",
     "title_ar": "منظومة واحدة وذكاء بلا حدود",
     "title_en": "One Ecosystem, Limitless Intelligence",
@@ -569,12 +545,11 @@
     ],
     "format": "pdf",
     "size_mb": 13.07,
-    "drive_url": "https://drive.google.com/file/d/1AE4wNgRSLyrviwYY0KBTPWVL44KU7mxi/view",
     "created": "2026-07-19T21:57:11.143Z",
     "price_sar": 199
   },
   {
-    "id": "16-FBGsE7YlVLfylgUM2gvtshbnxSiJ9h",
+    "id": "digital-income-strategy-your-three-pathways",
     "slug": "digital-income-strategy-your-three-pathways",
     "title_ar": "استراتيجية الدخل الرقمي: مساراتك الثلاثة",
     "title_en": "Digital Income Strategy: Your Three Pathways",
@@ -592,12 +567,11 @@
     ],
     "format": "pdf",
     "size_mb": 12.78,
-    "drive_url": "https://drive.google.com/file/d/16-FBGsE7YlVLfylgUM2gvtshbnxSiJ9h/view",
     "created": "2026-07-19T21:56:53.740Z",
     "price_sar": 199
   },
   {
-    "id": "1m4HW6MnaRM5Lm3ELOavJ4GWoowGtVzEI",
+    "id": "voice-agent-production-blueprint",
     "slug": "voice-agent-production-blueprint",
     "title_ar": "مخطط وكيل صوتي جاهز للإنتاج",
     "title_en": "Voice Agent Production Blueprint",
@@ -615,12 +589,11 @@
     ],
     "format": "pdf",
     "size_mb": 12.77,
-    "drive_url": "https://drive.google.com/file/d/1m4HW6MnaRM5Lm3ELOavJ4GWoowGtVzEI/view",
     "created": "2026-07-19T21:56:48.495Z",
     "price_sar": 199
   },
   {
-    "id": "13FBsY1DAYZhJnBR0GLOYb3DV2pAqYE2e",
+    "id": "hyper-scalable-agency-system",
     "slug": "hyper-scalable-agency-system",
     "title_ar": "نظام الوكالة القابل للتوسع",
     "title_en": "Hyper-Scalable Agency System",
@@ -638,12 +611,11 @@
     ],
     "format": "pdf",
     "size_mb": 11.96,
-    "drive_url": "https://drive.google.com/file/d/13FBsY1DAYZhJnBR0GLOYb3DV2pAqYE2e/view",
     "created": "2026-07-19T21:56:31.399Z",
     "price_sar": 199
   },
   {
-    "id": "1tAuWkbHAEkQFT63POEJT_lldIUQ7_ehx",
+    "id": "the-ai-skill-economy",
     "slug": "the-ai-skill-economy",
     "title_ar": "اقتصاد المهارات بالذكاء الاصطناعي",
     "title_en": "The AI Skill Economy",
@@ -661,12 +633,11 @@
     ],
     "format": "pdf",
     "size_mb": 9,
-    "drive_url": "https://drive.google.com/file/d/1tAuWkbHAEkQFT63POEJT_lldIUQ7_ehx/view",
     "created": "2026-07-19T21:56:06.586Z",
     "price_sar": 199
   },
   {
-    "id": "1XoNXJ7Q0I1hmOnb6PYbd_cPr_AauUJgt",
+    "id": "digital-organization-handbook",
     "slug": "digital-organization-handbook",
     "title_ar": "دليل التنظيم الرقمي",
     "title_en": "Digital Organization Handbook",
@@ -684,12 +655,11 @@
     ],
     "format": "pdf",
     "size_mb": 6.13,
-    "drive_url": "https://drive.google.com/file/d/1XoNXJ7Q0I1hmOnb6PYbd_cPr_AauUJgt/view",
     "created": "2026-07-19T21:55:51.270Z",
     "price_sar": 199
   },
   {
-    "id": "1tQQKUM12U9ETF7CtLKg5iUlBoH4nQexN",
+    "id": "saudi-health-innovation-guide",
     "slug": "saudi-health-innovation-guide",
     "title_ar": "مجموعة أدوات الابتكار الصحي السعودي",
     "title_en": "Saudi Health Innovation Guide",
@@ -707,12 +677,11 @@
     ],
     "format": "pdf",
     "size_mb": 21.34,
-    "drive_url": "https://drive.google.com/file/d/1tQQKUM12U9ETF7CtLKg5iUlBoH4nQexN/view",
     "created": "2026-07-19T22:00:31.325Z",
     "price_sar": 99
   },
   {
-    "id": "1oFIfxptF6Yxb5tjpx-00quq0oOQgcL-x",
+    "id": "saudi-health-transformation",
     "slug": "saudi-health-transformation",
     "title_ar": "التحول الصحي الشامل في المملكة",
     "title_en": "Saudi Health Transformation",
@@ -730,12 +699,11 @@
     ],
     "format": "pdf",
     "size_mb": 19.94,
-    "drive_url": "https://drive.google.com/file/d/1oFIfxptF6Yxb5tjpx-00quq0oOQgcL-x/view",
     "created": "2026-07-19T21:59:51.746Z",
     "price_sar": 99
   },
   {
-    "id": "1pERwy5tDhjMCrevv7rHxWrhuEsTraydr",
+    "id": "leading-joy-in-healthcare",
     "slug": "leading-joy-in-healthcare",
     "title_ar": "قيادة متعة العمل في الرعاية الصحية",
     "title_en": "Leading Joy in Healthcare",
@@ -753,12 +721,11 @@
     ],
     "format": "pdf",
     "size_mb": 18.7,
-    "drive_url": "https://drive.google.com/file/d/1pERwy5tDhjMCrevv7rHxWrhuEsTraydr/view",
     "created": "2026-07-19T21:59:41.478Z",
     "price_sar": 99
   },
   {
-    "id": "1Ht2eS0e2PvoOitB7qT0dLES70VHVFMw4",
+    "id": "etimad-and-nphies-integration",
     "slug": "etimad-and-nphies-integration",
     "title_ar": "تكامل منصتي اعتماد ونفيس",
     "title_en": "Etimad and NPHIES Integration",
@@ -776,12 +743,11 @@
     ],
     "format": "pdf",
     "size_mb": 18.57,
-    "drive_url": "https://drive.google.com/file/d/1Ht2eS0e2PvoOitB7qT0dLES70VHVFMw4/view",
     "created": "2026-07-19T21:59:26.991Z",
     "price_sar": 99
   },
   {
-    "id": "1PsvjMD1Si8wVbUVqC5a3Av1BI53l1EhY",
+    "id": "healthcare-ai-2025",
     "slug": "healthcare-ai-2025",
     "title_ar": "اتجاهات الرعاية الصحية والذكاء الاصطناعي لعام 2025",
     "title_en": "Healthcare AI 2025",
@@ -799,12 +765,11 @@
     ],
     "format": "pdf",
     "size_mb": 18.01,
-    "drive_url": "https://drive.google.com/file/d/1PsvjMD1Si8wVbUVqC5a3Av1BI53l1EhY/view",
     "created": "2026-07-19T21:58:53.001Z",
     "price_sar": 99
   },
   {
-    "id": "1fQjg6ie-8WJVJ2JaBKWCAC4nXj-Uj7yr",
+    "id": "the-decentralized-hospital",
     "slug": "the-decentralized-hospital",
     "title_ar": "المستشفى اللامركزي: المستشفى في المنزل",
     "title_en": "The Decentralized Hospital",
@@ -822,12 +787,11 @@
     ],
     "format": "pdf",
     "size_mb": 17.57,
-    "drive_url": "https://drive.google.com/file/d/1fQjg6ie-8WJVJ2JaBKWCAC4nXj-Uj7yr/view",
     "created": "2026-07-19T21:58:29.282Z",
     "price_sar": 99
   },
   {
-    "id": "1c8PkTE0rsqpvBkGZa72fVGC7YFldfc22",
+    "id": "clinical-code",
     "slug": "clinical-code",
     "title_ar": "الكود السريري: الذكاء الأصيل مقابل الاصطناعي",
     "title_en": "Clinical Code",
@@ -845,12 +809,11 @@
     ],
     "format": "pdf",
     "size_mb": 17.49,
-    "drive_url": "https://drive.google.com/file/d/1c8PkTE0rsqpvBkGZa72fVGC7YFldfc22/view",
     "created": "2026-07-19T21:58:22.989Z",
     "price_sar": 99
   },
   {
-    "id": "1oQGj4q9hACVlMXVtokgZUqEZ_JEUZrwE",
+    "id": "brainsait-health-os",
     "slug": "brainsait-health-os",
     "title_ar": "نظام التشغيل الصحي المفتوح BrainSAIT",
     "title_en": "BrainSAIT Health OS",
@@ -868,12 +831,11 @@
     ],
     "format": "pdf",
     "size_mb": 17.22,
-    "drive_url": "https://drive.google.com/file/d/1oQGj4q9hACVlMXVtokgZUqEZ_JEUZrwE/view",
     "created": "2026-07-19T21:58:07.160Z",
     "price_sar": 99
   },
   {
-    "id": "1jRJT61mYJZWofDLllKX7shQVHaIUinW8",
+    "id": "digital-health-bridge",
     "slug": "digital-health-bridge",
     "title_ar": "أكاديمية الصحة الرقمية: بناء الجسور بين الطب والتقنية",
     "title_en": "Digital Health Bridge",
@@ -891,12 +853,11 @@
     ],
     "format": "pdf",
     "size_mb": 13.74,
-    "drive_url": "https://drive.google.com/file/d/1jRJT61mYJZWofDLllKX7shQVHaIUinW8/view",
     "created": "2026-07-19T21:57:18.484Z",
     "price_sar": 99
   },
   {
-    "id": "1ox0ftk0VGiLkfeYxfOsXRDzryUdYsGSx",
+    "id": "the-hospital-at-home",
     "slug": "the-hospital-at-home",
     "title_ar": "المستشفى في المنزل",
     "title_en": "The Hospital at Home",
@@ -914,12 +875,11 @@
     ],
     "format": "pdf",
     "size_mb": 12.8,
-    "drive_url": "https://drive.google.com/file/d/1ox0ftk0VGiLkfeYxfOsXRDzryUdYsGSx/view",
     "created": "2026-07-19T21:56:58.086Z",
     "price_sar": 99
   },
   {
-    "id": "10bbHuagYzY1RBHwP3Q4iGlX5tRqdPHLg",
+    "id": "brainsait-ai-masterclass",
     "slug": "brainsait-ai-masterclass",
     "title_ar": "دورة BrainSAIT المتقدمة للذكاء الاصطناعي الصحي",
     "title_en": "BrainSAIT AI Masterclass",
@@ -937,12 +897,11 @@
     ],
     "format": "pdf",
     "size_mb": 9.92,
-    "drive_url": "https://drive.google.com/file/d/10bbHuagYzY1RBHwP3Q4iGlX5tRqdPHLg/view",
     "created": "2026-07-19T21:56:20.182Z",
     "price_sar": 99
   },
   {
-    "id": "1M8hK0lWXkKH3kWzd8RXTrdTl3HavIeEW",
+    "id": "sbs-nphies-integration-blueprint",
     "slug": "sbs-nphies-integration-blueprint",
     "title_ar": "مخطط تكامل SBS مع نفيس",
     "title_en": "SBS-NPHIES Integration Blueprint",
@@ -960,12 +919,11 @@
     ],
     "format": "pdf",
     "size_mb": 6.32,
-    "drive_url": "https://drive.google.com/file/d/1M8hK0lWXkKH3kWzd8RXTrdTl3HavIeEW/view",
     "created": "2026-07-19T21:55:59.083Z",
     "price_sar": 99
   },
   {
-    "id": "1MzrkYeaSF8XnaaxB8nNicPLH0twbZISv",
+    "id": "sdc-fhir-stu-4-notes",
     "slug": "sdc-fhir-stu-4-notes",
     "title_ar": "ملاحظات دليل التنفيذ SDC FHIR الإصدار STU 4",
     "title_en": "SDC FHIR STU 4 Notes",
@@ -983,7 +941,6 @@
     ],
     "format": "pdf",
     "size_mb": 2.93,
-    "drive_url": "https://drive.google.com/file/d/1MzrkYeaSF8XnaaxB8nNicPLH0twbZISv/view",
     "created": "2026-07-19T21:55:44.218Z",
     "price_sar": 99
   }
