@@ -10,7 +10,7 @@ npm run build    # outputs dist/
 ```
 
 ## Edit content
-- `src/data/catalog.json`: the books (built from the Google Drive folder). Add `"price_sar": 49` to a book to show a price.
+- `src/data/catalog.json`: the books (built from the Google Drive folder). Each book has a `price_sar` (SAR). Edit it per book.
 - `src/config.ts`: WhatsApp number (`9665XXXXXXXX`) and email for the order button.
 
 ## Deploy
