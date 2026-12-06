@@ -6,8 +6,8 @@ const resources = {
     translation: {
       brand: 'برين سايت',
       library: 'مكتبة برين سايت',
-      heroTitle: 'كتب عربية تُقرأ وتُطبَّق في نفس اليوم',
-      heroSub: 'أدلة عملية في الأعمال والتطوير والصحة والتقنية الحكومية، مع روايات للاستراحة بينها.',
+      heroTitle: 'اكتشف كتابك القادم واقرأه اليوم',
+      heroSub: 'متجر كتب رقمية عربي يجمع الأعمال والتطوير والصحة والتقنية والروايات في مكان واحد، مع معاينة الكتاب قبل الشراء وطلب سريع عبر واتساب.',
       searchPlaceholder: 'ابحث بعنوان الكتاب أو الموضوع',
       browse: 'تصفّح الكتب',
       all: 'الكل',
@@ -43,8 +43,8 @@ const resources = {
     translation: {
       brand: 'BrainSAIT',
       library: 'BrainSAIT Books',
-      heroTitle: 'Arabic books you can read and apply the same day',
-      heroSub: 'Practical guides in business, development, healthcare and government tech, with novels for the breaks in between.',
+      heroTitle: 'Find your next book and start reading today',
+      heroSub: 'An Arabic digital bookstore for business, development, healthcare, technology and fiction, with a preview before you buy and quick ordering on WhatsApp.',
       searchPlaceholder: 'Search by title or topic',
       browse: 'Browse books',
       all: 'All',
