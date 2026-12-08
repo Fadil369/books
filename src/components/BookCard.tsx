@@ -12,8 +12,16 @@ export function BookCard({ book, category, onOpen }: { book: Book; category?: Ca
       onClick={() => onOpen(book)}
       className="group flex w-full cursor-pointer flex-col text-start transition-transform duration-200 hover:-translate-y-1.5 focus-visible:-translate-y-1.5"
       aria-label={title}
+      data-testid="book-card"
     >
-      <BookCover title={title} category={book.category} seed={book.slug} />
+      <div className="relative w-full">
+        <BookCover title={title} category={book.category} seed={book.slug} image={book.cover_url} shape={book.cover_shape} />
+        {book.preview_url && (
+          <span data-testid="sample-badge" className="absolute -bottom-2.5 start-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-ember px-3 py-1 text-[11px] font-bold leading-none text-white shadow ring-2 ring-white rtl:translate-x-1/2">
+            {t('freeSample')}
+          </span>
+        )}
+      </div>
       <div className="mt-4 flex items-start justify-between gap-3">
         <h3 className="line-clamp-2 text-[15px] font-semibold leading-snug text-ink">{title}</h3>
       </div>

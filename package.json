@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/share-pages.mjs",
     "lint": "oxlint",
+    "check": "node scripts/check.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

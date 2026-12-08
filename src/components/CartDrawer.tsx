@@ -92,7 +92,7 @@ export function CartDrawer() {
               <ul className="flex-1 divide-y divide-midnight/10 overflow-y-auto px-6">
                 {items.map((b) => (
                   <li key={b.slug} className="flex items-center gap-4 py-4">
-                    <div className="w-14 shrink-0"><BookCover title="" category={b.category} seed={b.slug} size="sm" /></div>
+                    <div className="w-14 shrink-0"><BookCover title="" category={b.category} seed={b.slug} size="sm" image={b.cover_url} shape={b.cover_shape} /></div>
                     <div className="min-w-0 flex-1">
                       <p className="line-clamp-2 text-[15px] font-semibold leading-snug">{ar ? b.title_ar : b.title_en}</p>
                       <p className="mt-1 text-sm text-slate-brand">{b.price_sar} {t('sar')}</p>

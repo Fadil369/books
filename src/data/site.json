@@ -1,0 +1,8 @@
+{
+  "url": "https://fadil369.github.io/books/",
+  "blog": "https://fadil369.wordpress.com/",
+  "featured": {
+    "ar": ["the-republic-of-cells-complete-edition-arabic", "between-one-beat-and-another-arabic", "the-virtuous-state-nile-united-states-arabic", "all-men-passed-through-here"],
+    "en": ["the-republic-of-cells-complete-edition-english", "between-one-beat-and-another-english", "the-virtuous-state-nile-united-states-english", "all-men-passed-through-here"]
+  }
+}

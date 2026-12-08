@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next'
-import { applyDir } from '../i18n'
+import { applyDir, rememberLang } from '../i18n'
 import { useCart } from '../cart'
 
 export function Header() {
@@ -9,6 +9,7 @@ export function Header() {
     const next = i18n.language === 'ar' ? 'en' : 'ar'
     void i18n.changeLanguage(next)
     applyDir(next)
+    rememberLang(next)
   }
   return (
     <header className="glass absolute inset-x-4 top-4 z-20 mx-auto flex max-w-6xl items-center justify-between rounded-full px-5 py-2.5 text-white sm:inset-x-8">

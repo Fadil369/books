@@ -3,6 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 npm run build
+npm run check
 touch dist/.nojekyll && cp dist/index.html dist/404.html
 tmp=$(mktemp -d)
 git worktree add -f "$tmp" gh-pages 2>/dev/null || git worktree add --orphan -b gh-pages "$tmp"

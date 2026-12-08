@@ -18,7 +18,19 @@ const resources = {
       results: '{{count}} كتاب',
       noResults: 'لا توجد كتب مطابقة. جرّب كلمة أخرى أو اختر «الكل».',
       clear: 'مسح البحث',
-      preview: 'معاينة الكتاب',
+      freeSample: 'عينة مجانية',
+      freeOnly: 'عينات مجانية فقط',
+      lookInside: 'ألقِ نظرة داخل الكتاب',
+      shareLabel: 'شارك الكتاب',
+      shareWhatsApp: 'واتساب',
+      copyLink: 'نسخ الرابط',
+      copied: 'تم نسخ الرابط',
+      shareMore: 'خيارات أخرى',
+      shareText: '«{{title}}» في مكتبة برين سايت',
+      shareTextSample: 'اقرأ عينة مجانية من «{{title}}» في مكتبة برين سايت',
+      featuredNovels: 'روايات مختارة',
+      featuredSub: 'اقرأ البداية مجاناً ثم قرّر',
+      blog: 'مدونة المؤلف',
       order: 'اطلب عبر واتساب',
       askPrice: 'اسأل عن السعر',
       close: 'إغلاق',
@@ -76,7 +88,19 @@ const resources = {
       results: '{{count}} books',
       noResults: 'No matching books. Try another word or choose "All".',
       clear: 'Clear search',
-      preview: 'Preview book',
+      freeSample: 'Free sample',
+      freeOnly: 'Free samples only',
+      lookInside: 'Look inside',
+      shareLabel: 'Share this book',
+      shareWhatsApp: 'WhatsApp',
+      copyLink: 'Copy link',
+      copied: 'Link copied',
+      shareMore: 'More options',
+      shareText: '“{{title}}” at BrainSAIT Books',
+      shareTextSample: 'Read a free sample of “{{title}}” at BrainSAIT Books',
+      featuredNovels: 'Featured novels',
+      featuredSub: 'Read the opening free, then decide',
+      blog: "The author's blog",
       order: 'Order on WhatsApp',
       askPrice: 'Ask for price',
       close: 'Close',
@@ -127,10 +151,12 @@ const saved = (() => {
     return null
   }
 })()
+// A language the reader picked wins; otherwise a share link may ask for English with ?lang=en.
+const wanted = saved ?? new URLSearchParams(location.search).get('lang')
 
 void i18n.use(initReactI18next).init({
   resources,
-  lng: saved === 'en' ? 'en' : 'ar',
+  lng: wanted === 'en' ? 'en' : 'ar',
   fallbackLng: 'ar',
   interpolation: { escapeValue: false },
 })
@@ -138,6 +164,9 @@ void i18n.use(initReactI18next).init({
 export function applyDir(lng: string) {
   document.documentElement.lang = lng
   document.documentElement.dir = lng === 'ar' ? 'rtl' : 'ltr'
+}
+
+export function rememberLang(lng: string) {
   try {
     localStorage.setItem('lang', lng)
   } catch {

@@ -20,7 +20,14 @@
     "size_mb": 7.34,
     "created": "2026-12-05T07:25:28.069Z",
     "price_sar": 299,
-    "preview_url": "./samples/the-republic-of-cells-complete-edition-english.pdf"
+    "preview_url": "./samples/the-republic-of-cells-complete-edition-english.pdf",
+    "cover_url": "./covers/the-republic-of-cells-complete-edition-english.jpg",
+    "cover_shape": "portrait",
+    "peek": [
+      "./peek/the-republic-of-cells-complete-edition-english-1.jpg",
+      "./peek/the-republic-of-cells-complete-edition-english-2.jpg",
+      "./peek/the-republic-of-cells-complete-edition-english-3.jpg"
+    ]
   },
   {
     "id": "the-republic-of-cells-complete-edition-arabic",
@@ -42,7 +49,15 @@
     "format": "pdf",
     "size_mb": 11.07,
     "created": "2026-12-05T07:25:11.186Z",
-    "price_sar": 299
+    "price_sar": 299,
+    "preview_url": "./samples/the-republic-of-cells-complete-edition-arabic.pdf",
+    "cover_url": "./covers/the-republic-of-cells-complete-edition-arabic.jpg",
+    "cover_shape": "portrait",
+    "peek": [
+      "./peek/the-republic-of-cells-complete-edition-arabic-1.jpg",
+      "./peek/the-republic-of-cells-complete-edition-arabic-2.jpg",
+      "./peek/the-republic-of-cells-complete-edition-arabic-3.jpg"
+    ]
   },
   {
     "id": "the-virtuous-state-nile-united-states-arabic",
@@ -64,7 +79,15 @@
     "format": "pdf",
     "size_mb": 18.81,
     "created": "2026-12-05T08:31:20.864Z",
-    "price_sar": 250
+    "price_sar": 250,
+    "preview_url": "./samples/the-virtuous-state-nile-united-states-arabic.pdf",
+    "cover_url": "./covers/the-virtuous-state-nile-united-states-arabic.jpg",
+    "cover_shape": "portrait",
+    "peek": [
+      "./peek/the-virtuous-state-nile-united-states-arabic-1.jpg",
+      "./peek/the-virtuous-state-nile-united-states-arabic-2.jpg",
+      "./peek/the-virtuous-state-nile-united-states-arabic-3.jpg"
+    ]
   },
   {
     "id": "the-virtuous-state-nile-united-states-english",
@@ -86,7 +109,15 @@
     "format": "pdf",
     "size_mb": 18.5,
     "created": "2026-12-05T08:31:14.839Z",
-    "price_sar": 250
+    "price_sar": 250,
+    "preview_url": "./samples/the-virtuous-state-nile-united-states-english.pdf",
+    "cover_url": "./covers/the-virtuous-state-nile-united-states-english.jpg",
+    "cover_shape": "portrait",
+    "peek": [
+      "./peek/the-virtuous-state-nile-united-states-english-1.jpg",
+      "./peek/the-virtuous-state-nile-united-states-english-2.jpg",
+      "./peek/the-virtuous-state-nile-united-states-english-3.jpg"
+    ]
   },
   {
     "id": "between-one-beat-and-another-arabic",
@@ -109,7 +140,14 @@
     "size_mb": 1.6,
     "created": "2026-08-09T07:47:45.422Z",
     "price_sar": 250,
-    "preview_url": "./samples/between-one-beat-and-another-arabic.pdf"
+    "preview_url": "./samples/between-one-beat-and-another-arabic.pdf",
+    "cover_url": "./covers/between-one-beat-and-another-arabic.jpg",
+    "cover_shape": "portrait",
+    "peek": [
+      "./peek/between-one-beat-and-another-arabic-1.jpg",
+      "./peek/between-one-beat-and-another-arabic-2.jpg",
+      "./peek/between-one-beat-and-another-arabic-3.jpg"
+    ]
   },
   {
     "id": "between-one-beat-and-another-english",
@@ -132,7 +170,14 @@
     "size_mb": 1.51,
     "created": "2026-08-09T07:47:03.796Z",
     "price_sar": 250,
-    "preview_url": "./samples/between-one-beat-and-another-english.pdf"
+    "preview_url": "./samples/between-one-beat-and-another-english.pdf",
+    "cover_url": "./covers/between-one-beat-and-another-english.jpg",
+    "cover_shape": "portrait",
+    "peek": [
+      "./peek/between-one-beat-and-another-english-1.jpg",
+      "./peek/between-one-beat-and-another-english-2.jpg",
+      "./peek/between-one-beat-and-another-english-3.jpg"
+    ]
   },
   {
     "id": "all-men-passed-through-here",
@@ -155,28 +200,14 @@
     "size_mb": 3.9,
     "created": "2026-08-05T22:17:51.815Z",
     "price_sar": 250,
-    "preview_url": "./samples/all-men-passed-through-here.pdf"
-  },
-  {
-    "id": "all-men-passed-through-here-cover",
-    "slug": "all-men-passed-through-here-cover",
-    "title_ar": "كل الرجال مَرُّوا من هنا - الغلاف",
-    "title_en": "All Men Passed Through Here - Cover",
-    "author": "BrainSAIT",
-    "category": "novel",
-    "series": "all men",
-    "language": "ar",
-    "summary_ar": "غلاف رواية «الغرفة الزرقاء / كل الرجال مروا من هنا»، وعبارته: «ليست قصة جسد... إنها حكاية روح تبحث عن نفسها».",
-    "summary_en": "Cover file of the novel \"The Blue Room / All Men Passed Through Here\", with the tagline: \"Not the story of a body... but the tale of a soul searching for itself\".",
-    "tags": [
-      "رواية",
-      "غلاف",
-      "أدب عربي"
-    ],
-    "format": "pdf",
-    "size_mb": 2.4,
-    "created": "2026-08-09T07:36:31.495Z",
-    "price_sar": 250
+    "preview_url": "./samples/all-men-passed-through-here.pdf",
+    "cover_url": "./covers/all-men-passed-through-here.jpg",
+    "cover_shape": "portrait",
+    "peek": [
+      "./peek/all-men-passed-through-here-1.jpg",
+      "./peek/all-men-passed-through-here-2.jpg",
+      "./peek/all-men-passed-through-here-3.jpg"
+    ]
   },
   {
     "id": "saudi-sovereign-govtech-etimad-nphies-wathq-and-pdpl-guide",
@@ -242,7 +273,15 @@
     "format": "pdf",
     "size_mb": 18.34,
     "created": "2026-07-19T21:59:16.304Z",
-    "price_sar": 149
+    "price_sar": 149,
+    "preview_url": "./samples/one-million-rps-achieved.pdf",
+    "cover_url": "./covers/one-million-rps-achieved.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/one-million-rps-achieved-1.jpg",
+      "./peek/one-million-rps-achieved-2.jpg",
+      "./peek/one-million-rps-achieved-3.jpg"
+    ]
   },
   {
     "id": "dom-study-notes",
@@ -264,7 +303,14 @@
     "format": "pdf",
     "size_mb": 17.28,
     "created": "2026-07-19T21:58:12.732Z",
-    "price_sar": 149
+    "price_sar": 149,
+    "preview_url": "./samples/dom-study-notes.pdf",
+    "cover_url": "./covers/dom-study-notes.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/dom-study-notes-1.jpg",
+      "./peek/dom-study-notes-2.jpg"
+    ]
   },
   {
     "id": "stealth-python-networking",
@@ -286,7 +332,14 @@
     "format": "pdf",
     "size_mb": 16.26,
     "created": "2026-07-19T21:57:42.281Z",
-    "price_sar": 149
+    "price_sar": 149,
+    "preview_url": "./samples/stealth-python-networking.pdf",
+    "cover_url": "./covers/stealth-python-networking.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/stealth-python-networking-1.jpg",
+      "./peek/stealth-python-networking-2.jpg"
+    ]
   },
   {
     "id": "the-api-blueprint",
@@ -308,7 +361,14 @@
     "format": "pdf",
     "size_mb": 12.7,
     "created": "2026-07-19T21:56:43.965Z",
-    "price_sar": 149
+    "price_sar": 149,
+    "preview_url": "./samples/the-api-blueprint.pdf",
+    "cover_url": "./covers/the-api-blueprint.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/the-api-blueprint-1.jpg",
+      "./peek/the-api-blueprint-2.jpg"
+    ]
   },
   {
     "id": "apple-ai-anatomy",
@@ -331,7 +391,12 @@
     "size_mb": 9.49,
     "created": "2026-07-19T21:56:16.371Z",
     "price_sar": 149,
-    "preview_url": "./samples/apple-ai-anatomy.pdf"
+    "preview_url": "./samples/apple-ai-anatomy.pdf",
+    "cover_url": "./covers/apple-ai-anatomy.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/apple-ai-anatomy-1.jpg"
+    ]
   },
   {
     "id": "digital-autonomy-blueprint",
@@ -354,7 +419,13 @@
     "size_mb": 7.35,
     "created": "2026-07-19T21:56:02.883Z",
     "price_sar": 149,
-    "preview_url": "./samples/digital-autonomy-blueprint.pdf"
+    "preview_url": "./samples/digital-autonomy-blueprint.pdf",
+    "cover_url": "./covers/digital-autonomy-blueprint.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/digital-autonomy-blueprint-1.jpg",
+      "./peek/digital-autonomy-blueprint-2.jpg"
+    ]
   },
   {
     "id": "api-revision-notebook",
@@ -377,7 +448,10 @@
     "size_mb": 4.83,
     "created": "2026-07-19T21:55:47.566Z",
     "price_sar": 149,
-    "preview_url": "./samples/api-revision-notebook.pdf"
+    "preview_url": "./samples/api-revision-notebook.pdf",
+    "cover_url": "./covers/api-revision-notebook.jpg",
+    "cover_shape": "landscape",
+    "peek": []
   },
   {
     "id": "solo-ai-business-blueprint",
@@ -399,7 +473,15 @@
     "format": "pdf",
     "size_mb": 19.99,
     "created": "2026-07-19T21:59:56.940Z",
-    "price_sar": 199
+    "price_sar": 199,
+    "preview_url": "./samples/solo-ai-business-blueprint.pdf",
+    "cover_url": "./covers/solo-ai-business-blueprint.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/solo-ai-business-blueprint-1.jpg",
+      "./peek/solo-ai-business-blueprint-2.jpg",
+      "./peek/solo-ai-business-blueprint-3.jpg"
+    ]
   },
   {
     "id": "the-ultimate-persistent-ai-agent",
@@ -421,7 +503,15 @@
     "format": "pdf",
     "size_mb": 18.4,
     "created": "2026-07-19T21:59:21.939Z",
-    "price_sar": 199
+    "price_sar": 199,
+    "preview_url": "./samples/the-ultimate-persistent-ai-agent.pdf",
+    "cover_url": "./covers/the-ultimate-persistent-ai-agent.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/the-ultimate-persistent-ai-agent-1.jpg",
+      "./peek/the-ultimate-persistent-ai-agent-2.jpg",
+      "./peek/the-ultimate-persistent-ai-agent-3.jpg"
+    ]
   },
   {
     "id": "the-outlier-equation",
@@ -443,7 +533,14 @@
     "format": "pdf",
     "size_mb": 18.08,
     "created": "2026-07-19T21:59:00.540Z",
-    "price_sar": 199
+    "price_sar": 199,
+    "preview_url": "./samples/the-outlier-equation.pdf",
+    "cover_url": "./covers/the-outlier-equation.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/the-outlier-equation-1.jpg",
+      "./peek/the-outlier-equation-2.jpg"
+    ]
   },
   {
     "id": "from-mind-to-market",
@@ -465,7 +562,15 @@
     "format": "pdf",
     "size_mb": 17.04,
     "created": "2026-07-19T21:58:02.216Z",
-    "price_sar": 199
+    "price_sar": 199,
+    "preview_url": "./samples/from-mind-to-market.pdf",
+    "cover_url": "./covers/from-mind-to-market.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/from-mind-to-market-1.jpg",
+      "./peek/from-mind-to-market-2.jpg",
+      "./peek/from-mind-to-market-3.jpg"
+    ]
   },
   {
     "id": "professional-writing-mastery",
@@ -487,7 +592,14 @@
     "format": "pdf",
     "size_mb": 17.03,
     "created": "2026-07-19T21:57:57.068Z",
-    "price_sar": 199
+    "price_sar": 199,
+    "preview_url": "./samples/professional-writing-mastery.pdf",
+    "cover_url": "./covers/professional-writing-mastery.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/professional-writing-mastery-1.jpg",
+      "./peek/professional-writing-mastery-2.jpg"
+    ]
   },
   {
     "id": "etimad-digital-governance-blueprint",
@@ -509,7 +621,15 @@
     "format": "pdf",
     "size_mb": 15.71,
     "created": "2026-07-19T21:57:37.778Z",
-    "price_sar": 199
+    "price_sar": 199,
+    "preview_url": "./samples/etimad-digital-governance-blueprint.pdf",
+    "cover_url": "./covers/etimad-digital-governance-blueprint.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/etimad-digital-governance-blueprint-1.jpg",
+      "./peek/etimad-digital-governance-blueprint-2.jpg",
+      "./peek/etimad-digital-governance-blueprint-3.jpg"
+    ]
   },
   {
     "id": "the-on-premise-ai-blueprint",
@@ -531,7 +651,15 @@
     "format": "pdf",
     "size_mb": 13.75,
     "created": "2026-07-19T21:57:22.467Z",
-    "price_sar": 199
+    "price_sar": 199,
+    "preview_url": "./samples/the-on-premise-ai-blueprint.pdf",
+    "cover_url": "./covers/the-on-premise-ai-blueprint.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/the-on-premise-ai-blueprint-1.jpg",
+      "./peek/the-on-premise-ai-blueprint-2.jpg",
+      "./peek/the-on-premise-ai-blueprint-3.jpg"
+    ]
   },
   {
     "id": "one-ecosystem-limitless-intelligence",
@@ -553,7 +681,15 @@
     "format": "pdf",
     "size_mb": 13.07,
     "created": "2026-07-19T21:57:11.143Z",
-    "price_sar": 199
+    "price_sar": 199,
+    "preview_url": "./samples/one-ecosystem-limitless-intelligence.pdf",
+    "cover_url": "./covers/one-ecosystem-limitless-intelligence.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/one-ecosystem-limitless-intelligence-1.jpg",
+      "./peek/one-ecosystem-limitless-intelligence-2.jpg",
+      "./peek/one-ecosystem-limitless-intelligence-3.jpg"
+    ]
   },
   {
     "id": "digital-income-strategy-your-three-pathways",
@@ -575,7 +711,15 @@
     "format": "pdf",
     "size_mb": 12.78,
     "created": "2026-07-19T21:56:53.740Z",
-    "price_sar": 199
+    "price_sar": 199,
+    "preview_url": "./samples/digital-income-strategy-your-three-pathways.pdf",
+    "cover_url": "./covers/digital-income-strategy-your-three-pathways.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/digital-income-strategy-your-three-pathways-1.jpg",
+      "./peek/digital-income-strategy-your-three-pathways-2.jpg",
+      "./peek/digital-income-strategy-your-three-pathways-3.jpg"
+    ]
   },
   {
     "id": "voice-agent-production-blueprint",
@@ -597,7 +741,15 @@
     "format": "pdf",
     "size_mb": 12.77,
     "created": "2026-07-19T21:56:48.495Z",
-    "price_sar": 199
+    "price_sar": 199,
+    "preview_url": "./samples/voice-agent-production-blueprint.pdf",
+    "cover_url": "./covers/voice-agent-production-blueprint.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/voice-agent-production-blueprint-1.jpg",
+      "./peek/voice-agent-production-blueprint-2.jpg",
+      "./peek/voice-agent-production-blueprint-3.jpg"
+    ]
   },
   {
     "id": "hyper-scalable-agency-system",
@@ -619,7 +771,15 @@
     "format": "pdf",
     "size_mb": 11.96,
     "created": "2026-07-19T21:56:31.399Z",
-    "price_sar": 199
+    "price_sar": 199,
+    "preview_url": "./samples/hyper-scalable-agency-system.pdf",
+    "cover_url": "./covers/hyper-scalable-agency-system.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/hyper-scalable-agency-system-1.jpg",
+      "./peek/hyper-scalable-agency-system-2.jpg",
+      "./peek/hyper-scalable-agency-system-3.jpg"
+    ]
   },
   {
     "id": "the-ai-skill-economy",
@@ -642,7 +802,12 @@
     "size_mb": 9,
     "created": "2026-07-19T21:56:06.586Z",
     "price_sar": 199,
-    "preview_url": "./samples/the-ai-skill-economy.pdf"
+    "preview_url": "./samples/the-ai-skill-economy.pdf",
+    "cover_url": "./covers/the-ai-skill-economy.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/the-ai-skill-economy-1.jpg"
+    ]
   },
   {
     "id": "digital-organization-handbook",
@@ -665,7 +830,10 @@
     "size_mb": 6.13,
     "created": "2026-07-19T21:55:51.270Z",
     "price_sar": 199,
-    "preview_url": "./samples/digital-organization-handbook.pdf"
+    "preview_url": "./samples/digital-organization-handbook.pdf",
+    "cover_url": "./covers/digital-organization-handbook.jpg",
+    "cover_shape": "landscape",
+    "peek": []
   },
   {
     "id": "saudi-health-innovation-guide",
@@ -687,7 +855,15 @@
     "format": "pdf",
     "size_mb": 21.34,
     "created": "2026-07-19T22:00:31.325Z",
-    "price_sar": 99
+    "price_sar": 99,
+    "preview_url": "./samples/saudi-health-innovation-guide.pdf",
+    "cover_url": "./covers/saudi-health-innovation-guide.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/saudi-health-innovation-guide-1.jpg",
+      "./peek/saudi-health-innovation-guide-2.jpg",
+      "./peek/saudi-health-innovation-guide-3.jpg"
+    ]
   },
   {
     "id": "saudi-health-transformation",
@@ -709,7 +885,14 @@
     "format": "pdf",
     "size_mb": 19.94,
     "created": "2026-07-19T21:59:51.746Z",
-    "price_sar": 99
+    "price_sar": 99,
+    "preview_url": "./samples/saudi-health-transformation.pdf",
+    "cover_url": "./covers/saudi-health-transformation.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/saudi-health-transformation-1.jpg",
+      "./peek/saudi-health-transformation-2.jpg"
+    ]
   },
   {
     "id": "leading-joy-in-healthcare",
@@ -731,7 +914,15 @@
     "format": "pdf",
     "size_mb": 18.7,
     "created": "2026-07-19T21:59:41.478Z",
-    "price_sar": 99
+    "price_sar": 99,
+    "preview_url": "./samples/leading-joy-in-healthcare.pdf",
+    "cover_url": "./covers/leading-joy-in-healthcare.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/leading-joy-in-healthcare-1.jpg",
+      "./peek/leading-joy-in-healthcare-2.jpg",
+      "./peek/leading-joy-in-healthcare-3.jpg"
+    ]
   },
   {
     "id": "etimad-and-nphies-integration",
@@ -753,7 +944,14 @@
     "format": "pdf",
     "size_mb": 18.57,
     "created": "2026-07-19T21:59:26.991Z",
-    "price_sar": 99
+    "price_sar": 99,
+    "preview_url": "./samples/etimad-and-nphies-integration.pdf",
+    "cover_url": "./covers/etimad-and-nphies-integration.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/etimad-and-nphies-integration-1.jpg",
+      "./peek/etimad-and-nphies-integration-2.jpg"
+    ]
   },
   {
     "id": "healthcare-ai-2025",
@@ -775,7 +973,14 @@
     "format": "pdf",
     "size_mb": 18.01,
     "created": "2026-07-19T21:58:53.001Z",
-    "price_sar": 99
+    "price_sar": 99,
+    "preview_url": "./samples/healthcare-ai-2025.pdf",
+    "cover_url": "./covers/healthcare-ai-2025.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/healthcare-ai-2025-1.jpg",
+      "./peek/healthcare-ai-2025-2.jpg"
+    ]
   },
   {
     "id": "the-decentralized-hospital",
@@ -797,7 +1002,14 @@
     "format": "pdf",
     "size_mb": 17.57,
     "created": "2026-07-19T21:58:29.282Z",
-    "price_sar": 99
+    "price_sar": 99,
+    "preview_url": "./samples/the-decentralized-hospital.pdf",
+    "cover_url": "./covers/the-decentralized-hospital.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/the-decentralized-hospital-1.jpg",
+      "./peek/the-decentralized-hospital-2.jpg"
+    ]
   },
   {
     "id": "clinical-code",
@@ -819,7 +1031,14 @@
     "format": "pdf",
     "size_mb": 17.49,
     "created": "2026-07-19T21:58:22.989Z",
-    "price_sar": 99
+    "price_sar": 99,
+    "preview_url": "./samples/clinical-code.pdf",
+    "cover_url": "./covers/clinical-code.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/clinical-code-1.jpg",
+      "./peek/clinical-code-2.jpg"
+    ]
   },
   {
     "id": "brainsait-health-os",
@@ -841,7 +1060,14 @@
     "format": "pdf",
     "size_mb": 17.22,
     "created": "2026-07-19T21:58:07.160Z",
-    "price_sar": 99
+    "price_sar": 99,
+    "preview_url": "./samples/brainsait-health-os.pdf",
+    "cover_url": "./covers/brainsait-health-os.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/brainsait-health-os-1.jpg",
+      "./peek/brainsait-health-os-2.jpg"
+    ]
   },
   {
     "id": "digital-health-bridge",
@@ -863,7 +1089,15 @@
     "format": "pdf",
     "size_mb": 13.74,
     "created": "2026-07-19T21:57:18.484Z",
-    "price_sar": 99
+    "price_sar": 99,
+    "preview_url": "./samples/digital-health-bridge.pdf",
+    "cover_url": "./covers/digital-health-bridge.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/digital-health-bridge-1.jpg",
+      "./peek/digital-health-bridge-2.jpg",
+      "./peek/digital-health-bridge-3.jpg"
+    ]
   },
   {
     "id": "the-hospital-at-home",
@@ -885,7 +1119,14 @@
     "format": "pdf",
     "size_mb": 12.8,
     "created": "2026-07-19T21:56:58.086Z",
-    "price_sar": 99
+    "price_sar": 99,
+    "preview_url": "./samples/the-hospital-at-home.pdf",
+    "cover_url": "./covers/the-hospital-at-home.jpg",
+    "cover_shape": "landscape",
+    "peek": [
+      "./peek/the-hospital-at-home-1.jpg",
+      "./peek/the-hospital-at-home-2.jpg"
+    ]
   },
   {
     "id": "brainsait-ai-masterclass",
@@ -908,7 +1149,10 @@
     "size_mb": 9.92,
     "created": "2026-07-19T21:56:20.182Z",
     "price_sar": 99,
-    "preview_url": "./samples/brainsait-ai-masterclass.pdf"
+    "preview_url": "./samples/brainsait-ai-masterclass.pdf",
+    "cover_url": "./covers/brainsait-ai-masterclass.jpg",
+    "cover_shape": "landscape",
+    "peek": []
   },
   {
     "id": "sbs-nphies-integration-blueprint",
@@ -931,7 +1175,10 @@
     "size_mb": 6.32,
     "created": "2026-07-19T21:55:59.083Z",
     "price_sar": 99,
-    "preview_url": "./samples/sbs-nphies-integration-blueprint.pdf"
+    "preview_url": "./samples/sbs-nphies-integration-blueprint.pdf",
+    "cover_url": "./covers/sbs-nphies-integration-blueprint.jpg",
+    "cover_shape": "landscape",
+    "peek": []
   },
   {
     "id": "sdc-fhir-stu-4-notes",

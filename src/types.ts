@@ -16,6 +16,11 @@ export interface Book {
   size_mb: number | null
   /** Optional public sample (a few pages). Never the full book. */
   preview_url?: string
+  /** First sample page, shown as the cover. Made by scripts/samples. */
+  cover_url?: string
+  cover_shape?: 'portrait' | 'landscape'
+  /** Up to three sample pages shown inside the book window. */
+  peek?: string[]
   created: string
   /** Optional price in SAR. Leave out to show "ask for price". */
   price_sar?: number

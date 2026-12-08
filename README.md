@@ -24,4 +24,9 @@ Books with a link get a "Buy now" button; only `buy.stripe.com` / `checkout.stri
 ## Protecting the paid files
 This is a static public site: it must never contain links to full books. Books are delivered manually (or via Stripe) after payment.
 - Keep the Drive files **restricted** (not "Anyone with the link").
-- To offer a free sample, add `"preview_url"` (a short sample PDF, not the book) to a book in `src/data/catalog.json`.
+- Free samples are cut by `scripts/samples/make_samples.py sources.json` (see the top of that file). It also makes the covers,
+  look-inside pages and link-preview images, from sampled pages only. Keep `sources.json` and the full books outside this repo.
+
+## Sharing
+Every book has its own address, `https://fadil369.github.io/books/book/<slug>/`, with its own preview image.
+The build writes those pages. `npm run check` verifies samples (10 book pages at most), images and share pages; deploy runs it.
