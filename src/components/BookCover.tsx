@@ -6,7 +6,7 @@ const palette: Record<CategoryId, [string, string, string]> = {
   develop: ['#0b1220', '#1a365d', '#0ea5e9'],
   gov: ['#1a365d', '#334155', '#64748b'],
   healthcare: ['#0c4a6e', '#0ea5e9', '#7dd3fc'],
-  novel: ['#431407', '#c2410c', '#ea580c'],
+  novel: ['#0e1a1c', '#4a1616', '#8a2424'],
 }
 
 function hash(s: string) {
@@ -20,28 +20,19 @@ export function BookCover({ title, category, seed, size = 'md', image, shape }: 
   const angle = 130 + (hash(seed) % 70)
   const dotX = 15 + (hash(seed + 'x') % 70)
   const lg = size === 'lg'
-  const frame = 'relative aspect-[3/4] w-full overflow-hidden rounded-[10px] shadow-[0_18px_40px_-18px_rgb(11_18_32/0.55)]'
+  const ratio = category === 'novel' ? 'aspect-[2/3]' : 'aspect-video'
+  const frame = `relative ${ratio} w-full overflow-hidden rounded-md shadow-[0_18px_34px_-20px_rgb(14_26_28/0.7)]`
   const background = `linear-gradient(${angle}deg, ${a} 0%, ${b} 62%, ${c} 130%)`
-  if (image && shape === 'portrait') {
-    return (
-      <div className={frame} style={{ background }} aria-hidden="true">
-        <img src={image} alt="" loading="lazy" decoding="async" className="absolute inset-0 size-full object-contain" />
-      </div>
-    )
-  }
   if (image) {
     return (
-      <div className={`${frame} flex flex-col justify-center`} style={{ background }} aria-hidden="true">
-        <img src={image} alt="" loading="lazy" decoding="async" className="mx-auto w-[88%] rounded-md shadow-lg" />
-        {size !== 'sm' && (
-          <p className={`mx-[8%] mt-4 line-clamp-3 text-center font-bold leading-snug text-white [text-wrap:balance] ${lg ? 'text-lg' : 'text-[13px] sm:text-[15px]'}`}>{title}</p>
-        )}
+      <div className={`${frame} bg-night`} aria-hidden="true">
+        <img src={image} alt="" loading="lazy" decoding="async" className={`absolute inset-0 size-full ${shape === 'portrait' && category === 'novel' ? 'object-cover' : 'object-contain'}`} />
       </div>
     )
   }
   return (
     <div
-      className="relative aspect-[3/4] w-full overflow-hidden rounded-[10px] shadow-[0_18px_40px_-18px_rgb(11_18_32/0.55)]"
+      className={frame}
       style={{ background }}
       aria-hidden="true"
     >
@@ -55,8 +46,7 @@ export function BookCover({ title, category, seed, size = 'md', image, shape }: 
       <div className={`absolute inset-0 flex flex-col justify-end ps-[16%] pe-[9%] ${lg ? 'pb-8' : 'pb-5'}`}>
         <div className="mb-3 h-[3px] w-8 bg-white/70" />
         {size !== 'sm' && <>
-        <p className={`font-bold leading-snug text-white [text-wrap:balance] ${lg ? 'text-2xl' : 'text-[15px]'} line-clamp-4`}>{title}</p>
-        <p className={`mt-2 font-medium text-white/70 ${lg ? 'text-sm' : 'text-[11px]'}`}>BrainSAIT</p>
+        <p className={`font-bold leading-snug text-white [text-wrap:balance] ${lg ? 'text-2xl' : 'text-[15px]'} line-clamp-2`}>{title}</p>
         </>}
       </div>
     </div>

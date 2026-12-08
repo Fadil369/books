@@ -38,6 +38,13 @@ for (const b of catalog) {
 const walk = (d) => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(d, e.name)) : [join(d, e.name)]))
 for (const f of walk(pub(''))) check(!/\.(pdf|docx?|epub|zip)$/i.test(f) || samples.has(f), `unlisted document in public/: ${f.slice(root.length + 1)}`)
 
+// The English site must not show Arabic tags or raw series keys.
+const names = json('src/data/names.json')
+for (const b of catalog) {
+  for (const t of b.tags) check(!/[\u0600-\u06FF]/.test(t) || !!names.tags[t], `tag without English: ${t}`)
+  check(!b.series || (!!names.series[b.series]?.ar && !!names.series[b.series]?.en), `series without names: ${b.series}`)
+}
+
 const dist = join(root, 'dist')
 if (!existsSync(dist)) fails.push('dist/ missing: run npm run build first')
 else for (const b of catalog) {

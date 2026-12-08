@@ -6,7 +6,7 @@ import site from '../data/site.json'
 /** The public address of one book: a small page with its own link preview (scripts/share-pages.mjs). */
 const bookUrl = (slug: string) => `${site.url}book/${slug}/`
 
-const pill = 'inline-flex min-h-11 cursor-pointer items-center justify-center rounded-full bg-paper px-5 text-sm font-semibold text-midnight transition-colors hover:bg-slate-200'
+const pill = 'inline-flex min-h-11 cursor-pointer items-center justify-center rounded-full bg-white px-5 text-sm font-semibold text-midnight ring-1 ring-midnight/20 transition-colors hover:ring-medical'
 
 export function ShareRow({ book, title }: { book: Book; title: string }) {
   const { t } = useTranslation()

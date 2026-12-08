@@ -11,7 +11,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@paper-design/shaders-react": "^0.0.84",
     "i18next": "^27.2.11",
     "motion": "^15.0.1",
     "react": "^19.3.1",

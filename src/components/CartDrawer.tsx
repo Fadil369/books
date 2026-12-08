@@ -1,8 +1,10 @@
-import { useEffect, useState, type FormEvent } from 'react'
+import { useRef, useState, type FormEvent } from 'react'
 import { useTranslation } from 'react-i18next'
 import { motion } from 'motion/react'
 import { useCart } from '../cart'
 import { config } from '../config'
+import { useDialog } from '../useDialog'
+import { latinDigits } from '../text'
 import { BookCover } from './BookCover'
 
 type Step = 'cart' | 'details' | 'sent'
@@ -15,22 +17,15 @@ export function CartDrawer() {
   const [form, setForm] = useState({ name: '', phone: '', city: '', notes: '' })
   const [errors, setErrors] = useState<{ name?: boolean; phone?: boolean }>({})
   const [sentTotal, setSentTotal] = useState(0)
+  const [link, setLink] = useState('')
   const close = () => setOpen(false)
 
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && close()
-    document.addEventListener('keydown', onKey)
-    document.body.style.overflow = 'hidden'
-    return () => {
-      document.removeEventListener('keydown', onKey)
-      document.body.style.overflow = ''
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [])
+  const panel = useRef<HTMLElement>(null)
+  useDialog(panel, close)
 
   const submit = (e: FormEvent) => {
     e.preventDefault()
-    const digits = form.phone.replace(/[\s()+-]/g, '')
+    const digits = latinDigits(form.phone).replace(/[\s()+-]/g, '')
     const err = { name: form.name.trim().length < 2, phone: !/^\d{9,15}$/.test(digits) }
     setErrors(err)
     if (err.name || err.phone) return
@@ -47,9 +42,11 @@ export function CartDrawer() {
       form.city.trim() && `المدينة: ${form.city.trim()}`,
       form.notes.trim() && `ملاحظات: ${form.notes.trim()}`,
     ].filter((l): l is string => typeof l === 'string')
-    window.open(`https://wa.me/${config.whatsapp}?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener,noreferrer')
+    const url = `https://wa.me/${config.whatsapp}?text=${encodeURIComponent(lines.join('\n'))}`
+    window.open(url, '_blank', 'noopener,noreferrer')
+    // The cart is kept until the buyer says it was sent: an in-app browser may block the window.
+    setLink(url)
     setSentTotal(total)
-    clear()
     setStep('sent')
   }
 
@@ -58,10 +55,12 @@ export function CartDrawer() {
   return (
     <motion.div className="fixed inset-0 z-50 bg-ink/70 backdrop-blur-sm" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onMouseDown={(e) => e.target === e.currentTarget && close()}>
       <motion.aside
+        ref={panel}
+        tabIndex={-1}
         role="dialog"
         aria-modal="true"
         aria-label={t('cart')}
-        className="absolute inset-y-0 end-0 flex w-full max-w-md flex-col bg-white shadow-2xl"
+        className="absolute inset-y-0 end-0 flex w-full max-w-md flex-col bg-white shadow-2xl !outline-none"
         initial={{ x: ar ? '-100%' : '100%' }}
         animate={{ x: 0 }}
         exit={{ x: ar ? '-100%' : '100%' }}
@@ -69,7 +68,7 @@ export function CartDrawer() {
       >
         <div className="flex items-center justify-between border-b border-midnight/10 px-6 py-4">
           <h2 className="text-xl font-bold">{step === 'details' ? t('checkout') : t('cart')}</h2>
-          <button onClick={close} aria-label={t('close')} className="grid size-10 cursor-pointer place-items-center rounded-full bg-paper text-xl text-slate-brand hover:bg-slate-200">×</button>
+          <button onClick={close} aria-label={t('close')} className="grid size-11 cursor-pointer place-items-center rounded-full bg-paper text-xl text-slate-brand hover:bg-slate-200">×</button>
         </div>
 
         {step === 'sent' && (
@@ -77,7 +76,9 @@ export function CartDrawer() {
             <div className="grid size-16 place-items-center rounded-full bg-signal/15 text-3xl text-signal" aria-hidden="true">✓</div>
             <h3 className="mt-5 text-xl font-bold">{t('sentTitle')}</h3>
             <p className="mt-2 max-w-[34ch] leading-7 text-slate-brand">{t('sentBody', { total: sentTotal })}</p>
-            <button onClick={close} className="mt-7 min-h-12 cursor-pointer rounded-full bg-midnight px-8 font-semibold text-white">{t('continueShopping')}</button>
+            <a href={link} target="_blank" rel="noopener noreferrer" className="mt-7 inline-flex min-h-12 items-center justify-center rounded-full bg-order px-8 font-semibold text-white">{t('openWhatsApp')}</a>
+            <button onClick={() => { clear(); close() }} className="mt-3 min-h-12 cursor-pointer rounded-full border border-midnight/20 px-8 font-semibold text-midnight">{t('sentClear')}</button>
+            <button onClick={close} className="mt-2 min-h-11 cursor-pointer px-4 font-semibold text-medical underline">{t('continueShopping')}</button>
           </div>
         )}
 
@@ -128,7 +129,7 @@ export function CartDrawer() {
             </label>
             <div className="mt-6 flex items-center justify-between text-lg font-bold"><span>{t('total')}</span><span>{total} {t('sar')}</span></div>
             <p className="mt-2 text-sm leading-6 text-slate-brand">{t('checkoutNote')}</p>
-            <button type="submit" className="mt-4 min-h-12 w-full cursor-pointer rounded-full bg-ember font-semibold text-white hover:bg-orange-700">{t('sendOrder')}</button>
+            <button type="submit" className="mt-4 min-h-12 w-full cursor-pointer rounded-full bg-order font-semibold text-white hover:brightness-110">{t('sendOrder')}</button>
             <button type="button" onClick={() => setStep('cart')} className="mt-2 min-h-12 w-full cursor-pointer rounded-full font-semibold text-midnight hover:bg-paper">{t('back')}</button>
           </form>
         )}

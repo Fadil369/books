@@ -40,14 +40,40 @@ def resized(im, width):
 
 
 def trim_band(im):
-    """Drop a blank white strip under a dark cover image (some books' first page does not fill the sheet)."""
+    """Drop blank pale strips around a dark cover image (some books' first page does not fill the sheet)."""
     grey = im.convert('L')
-    if grey.getpixel((2, 2)) > 100:
+    w, h = im.size
+    if w >= h:  # slide pages keep their own borders
         return im
-    h = im.height
-    while h > 1 and grey.crop((0, h - 1, im.width, h)).getextrema()[0] >= 245:
-        h -= 1
-    return im.crop((0, 0, im.width, h)) if h < im.height else im
+    if sorted(grey.getpixel(p) for p in ((w // 8, h // 8), (w // 2, h // 2), (w // 8, h * 7 // 8)))[1] > 100:
+        return im
+    pale = lambda box: grey.crop(box).getextrema()[0] >= 200
+    l, t, r, b = 0, 0, w, h
+    while b - t > h * 0.8 and pale((l, b - 1, r, b)): b -= 1
+    while b - t > h * 0.8 and pale((l, t, r, t + 1)): t += 1
+    while r - l > w * 0.8 and pale((r - 1, t, r, b)): r -= 1
+    while r - l > w * 0.8 and pale((l, t, l + 1, b)): l += 1
+    return im.crop((l, t, r, b))
+
+
+def ink(im):
+    """How much of a page carries something: share of pixels that differ from its paper colour."""
+    grey = im.convert('L').resize((200, max(1, round(im.height * 200 / im.width))))
+    hist = grey.histogram()
+    paper = hist.index(max(hist))
+    return sum(n for v, n in enumerate(hist) if abs(v - paper) > 40) / sum(hist)
+
+
+def peek_pages(pages):
+    """Up to three pages after the cover, in order, passing over nearly blank ones when there are others."""
+    rest = pages[1:]
+    want = min(3, len(rest))
+    if not rest:
+        return []
+    typical = sorted(map(ink, rest))[len(rest) // 2]
+    full = [i for i, im in enumerate(rest) if ink(im) >= typical * 0.6]
+    chosen = sorted((full + [i for i in range(len(rest)) if i not in full])[:want])
+    return [rest[i] for i in chosen]
 
 
 def drop_images(slug):
@@ -116,7 +142,7 @@ def main():
         shape = 'landscape' if first.width > first.height else 'portrait'
         resized(first, 640 if shape == 'landscape' else 480).save(f'{PUBLIC}/covers/{slug}.jpg', quality=78, optimize=True)
         peek = []
-        for i, im in enumerate(p['rasters'][1:4], 1):
+        for i, im in enumerate(peek_pages(p['rasters']), 1):
             resized(im, 480 if im.width > im.height else 360).save(f'{PUBLIC}/peek/{slug}-{i}.jpg', quality=70, optimize=True)
             peek.append(f'./peek/{slug}-{i}.jpg')
         by_slug[slug].update(preview_url=f'./samples/{slug}.pdf', cover_url=f'./covers/{slug}.jpg', cover_shape=shape, peek=peek)
