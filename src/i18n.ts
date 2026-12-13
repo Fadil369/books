@@ -164,22 +164,103 @@ const resources = {
       sentBody: 'Send the message in WhatsApp to confirm. Your order total is {{total}} SAR.',
     },
   },
+  am: {
+    translation: {
+      brand: 'BrainSAIT',
+      library: 'BrainSAIT መጻሕፍት',
+      heroTitle: 'ቀጣዩን መጽሐፍዎን ያግኙና ዛሬውኑ ማንበብ ይጀምሩ',
+      heroSub: 'የንግድ፣ ልማት፣ ጤና፣ ቴክኖሎጂ እና ልቦለድ ዲጂታል የመጻሕፍት መደብር፤ ከመግዛትዎ በፊት ነፃ ቅድመ-እይታ እና በWhatsApp ፈጣን ትዕዛዝ።',
+      searchPlaceholder: 'በርዕስ ወይም በርዕሰ ጉዳይ ይፈልጉ',
+      browse: 'መጻሕፍትን ያስሱ',
+      all: 'ሁሉም',
+      sort: 'ደርድር',
+      featured: 'ተለይተው የቀረቡ',
+      newest: 'አዲስ',
+      titleSort: 'ርዕስ',
+      results_one: '{{count}} መጽሐፍ',
+      results_other: '{{count}} መጻሕፍት',
+      keepReading: 'ንባብዎን በነፃ ይቀጥሉ',
+      orderBook: 'ልቦለዱን ይዘዙ፣ {{price}} SAR',
+      otherEdition: 'የዓረብኛ እትም',
+      guides: 'መመሪያዎችና ማስታወሻዎች',
+      allBooks: 'መጻሕፍት',
+      openWhatsApp: 'WhatsApp ክፈት',
+      sentClear: 'ልኬዋለሁ፣ ጋሪዬን አጽዳ',
+      contactWhatsApp: 'በWhatsApp ያነጋግሩን',
+      noResults: 'የሚዛመዱ መጻሕፍት የሉም። ሌላ ቃል ይሞክሩ ወይም "ሁሉም" ይምረጡ።',
+      clear: 'ፍለጋ አጽዳ',
+      freeSample: 'ነፃ ናሙና',
+      freeOnly: 'ነፃ ናሙናዎች ብቻ',
+      lookInside: 'ውስጡን ይመልከቱ',
+      shareLabel: 'ይህን መጽሐፍ ያጋሩ',
+      shareWhatsApp: 'WhatsApp',
+      copyLink: 'አገናኝ ቅዳ',
+      copied: 'አገናኝ ተቀድቷል',
+      shareMore: 'ተጨማሪ አማራጮች',
+      shareText: '«{{title}}» በBrainSAIT መጻሕፍት',
+      shareTextSample: 'የ«{{title}}» ነፃ ናሙና በBrainSAIT መጻሕፍት ያንብቡ',
+      featuredNovels: 'ተለይተው የቀረቡ መጻሕፍት',
+      featuredSub: 'መግቢያውን በነፃ ያንብቡና ከዚያ ይወስኑ',
+      blog: 'የደራሲው ብሎግ',
+      order: 'በWhatsApp ይዘዙ',
+      askPrice: 'ዋጋ ይጠይቁ',
+      close: 'ዝጋ',
+      about: 'ስለዚህ መጽሐፍ',
+      format: 'ቅርጸት',
+      size: 'መጠን',
+      language: 'ቋንቋ',
+      series: 'ተከታታይ',
+      langAr: 'ዓረብኛ',
+      langEn: 'እንግሊዝኛ',
+      langBoth: 'ዓረብኛና እንግሊዝኛ',
+      sar: 'SAR',
+      books: 'መጻሕፍት',
+      categories: 'ምድቦች',
+      orderMsg: 'ሰላም፣ ይህን መጽሐፍ ማዘዝ እፈልጋለሁ: {{title}}',
+      footer: 'መብቱ በሕግ የተጠበቀ ነው፣ BrainSAIT',
+      switchLang: 'አማርኛ',
+      skip: 'ወደ ይዘቱ ይዝለሉ',
+      buyNow: 'አሁን ይግዙ',
+      payItem: 'ክፈል',
+      cart: 'ጋሪ',
+      addToCart: 'ወደ ጋሪ አክል',
+      inCart: 'ጋሪ ውስጥ አለ · ጋሪን ይመልከቱ',
+      cartEmpty: 'ጋሪዎ ባዶ ነው። መጻሕፍቱን ያስሱና የወደዱትን ያክሉ።',
+      continueShopping: 'ግዢን ይቀጥሉ',
+      remove: 'አስወግድ',
+      total: 'ጠቅላላ',
+      checkout: 'ክፍያ',
+      back: 'ወደ ጋሪ ተመለስ',
+      fName: 'ሙሉ ስም',
+      fPhone: 'የሞባይል ቁጥር',
+      fCity: 'ከተማ (አማራጭ)',
+      fNotes: 'ማስታወሻ (አማራጭ)',
+      errName: 'ስምዎን ያስገቡ።',
+      errPhone: 'ትክክለኛ የሞባይል ቁጥር (ከ9 እስከ 15 አኃዞች) ያስገቡ።',
+      checkoutNote: 'ትዕዛዝዎን የያዘ ዝግጁ መልእክት በWhatsApp ይከፈታል። ዋጋውን፣ የክፍያ ዘዴውንና መላኪያውን እዚያ እናረጋግጣለን።',
+      sendOrder: 'ትዕዛዝ በWhatsApp ላክ',
+      sentTitle: 'ትዕዛዝዎ ዝግጁ ነው',
+      sentBody: 'ለማረጋገጥ መልእክቱን በWhatsApp ይላኩ። የትዕዛዝዎ ጠቅላላ ዋጋ {{total}} SAR ነው።',
+    },
+  },
 }
 
+const urlLang = new URLSearchParams(location.search).get('lang')
 const saved = (() => {
   try {
-    return localStorage.getItem('lang')
+    return localStorage.getItem('lang') || localStorage.getItem('bs-lang')
   } catch {
     return null
   }
 })()
-// A language the reader picked wins; otherwise a share link may ask for English with ?lang=en.
-const wanted = saved ?? new URLSearchParams(location.search).get('lang')
+// URL ?lang= wins over stored preference; falls back to Arabic.
+const rawWanted = urlLang ?? saved
+const wanted = rawWanted === 'am' || rawWanted === 'en' || rawWanted === 'ar' ? rawWanted : 'ar'
 
 void i18n.use(initReactI18next).init({
   resources,
-  lng: wanted === 'en' ? 'en' : 'ar',
-  fallbackLng: 'ar',
+  lng: wanted,
+  fallbackLng: 'en',
   interpolation: { escapeValue: false },
 })
 
@@ -191,6 +272,7 @@ export function applyDir(lng: string) {
 export function rememberLang(lng: string) {
   try {
     localStorage.setItem('lang', lng)
+    localStorage.setItem('bs-lang', lng)
   } catch {
     /* storage unavailable: fine */
   }
